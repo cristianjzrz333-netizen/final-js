@@ -82,7 +82,7 @@ function  calcularDescuento (totalSub) {
         porcentajeDescuento = 5;
         valorDescuento = totalSub * porcentajeDescuento / 100;
 
-    }else {Ñ
+    }else {
         porcentajeDescuento = 10;
         valorDescuento =  totalSub * porcentajeDescuento/ 100;
     }
