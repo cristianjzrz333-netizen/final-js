@@ -1,0 +1,299 @@
+
+/* ==============================
+   CONFIGURACIÓN GENERAL
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F3F4F6;
+    color: #1F2937;
+    padding: 30px 15px;
+}
+
+/* ==============================
+   CONTENEDOR PRINCIPAL
+============================== */
+
+.contenedor-principal {
+    width: 100%;
+    max-width: 950px;
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.contenedor-principal h1 {
+    text-align: center;
+    font-size: 30px;
+    color: #1E3A8A;
+}
+
+/* ==============================
+   CONTENEDOR DE REGISTRO
+============================== */
+
+.contenedor-registro {
+    background-color: #FFFFFF;
+    padding: 30px;
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.contenedor-registro__titulo {
+    font-size: 22px;
+    color: #1F2937;
+    border-bottom: 2px solid #E5E7EB;
+    padding-bottom: 12px;
+}
+
+/* ==============================
+   CAMPOS DEL FORMULARIO
+============================== */
+
+.contenedor-inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.contenedor-inputs__campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.contenedor-inputs__campo label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #374151;
+}
+
+.contenedor-inputs__campo input,
+.contenedor-inputs__campo select {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+
+    border: 1px solid #D1D5DB;
+    border-radius: 7px;
+    background-color: #FFFFFF;
+    color: #1F2937;
+
+    outline: none;
+    transition: border 0.2s, box-shadow 0.2s;
+}
+
+/* Efecto al seleccionar un campo */
+
+.contenedor-inputs__campo input:focus,
+.contenedor-inputs__campo select:focus {
+    border-color: #2563EB;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* Campo deshabilitado */
+
+.contenedor-inputs__campo input:disabled {
+    background-color: #F3F4F6;
+    color: #6B7280;
+    cursor: not-allowed;
+}
+
+/* ==============================
+   MENSAJES Y SUBTOTAL
+============================== */
+
+#subtotal {
+    font-size: 16px;
+    font-weight: bold;
+    color: #1E40AF;
+}
+
+/* Mensajes de error */
+
+#aviso {
+    color: #DC2626;
+    background-color: #FEF2F2;
+    border-left: 4px solid #DC2626;
+    border-radius: 5px;
+
+    padding: 12px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* ==============================
+   BOTONES
+============================== */
+
+button {
+    padding: 13px 18px;
+    border: none;
+    border-radius: 7px;
+
+    background-color: #2563EB;
+    color: #FFFFFF;
+
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+button:hover {
+    background-color: #1D4ED8;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* Botón de nuevo pedido */
+
+#eliminar {
+    background-color: #DC2626;
+}
+
+#eliminar:hover {
+    background-color: #B91C1C;
+}
+
+/* ==============================
+   TABLA DE PEDIDOS
+============================== */
+
+.contenedor-registro__tabla {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.contenedor-registro__tabla th {
+    background-color: #1E3A8A;
+    color: #FFFFFF;
+
+    padding: 15px 10px;
+    font-size: 14px;
+}
+
+.contenedor-registro__tabla td {
+    padding: 14px 10px;
+    border-bottom: 1px solid #E5E7EB;
+    font-size: 14px;
+}
+
+/* Filas alternadas */
+
+.contenedor-registro__tabla tbody tr:nth-child(even) {
+    background-color: #F3F4F6;
+}
+
+/* Efecto dinámico al pasar el cursor */
+
+.contenedor-registro__tabla tbody tr {
+    transition: background-color 0.2s;
+}
+
+.contenedor-registro__tabla tbody tr:hover {
+    background-color: #DBEAFE;
+}
+
+/* ==============================
+   RESUMEN DEL PEDIDO
+============================== */
+
+.contenedor-resumen {
+    background-color: #F8FAFC;
+    border: 1px solid #E5E7EB;
+    border-radius: 8px;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contenedor-resumen h2 {
+    font-size: 19px;
+    color: #1E3A8A;
+}
+
+#resumen {
+    padding-left: 20px;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#resumen li {
+    font-size: 14px;
+    color: #374151;
+
+}
+
+#resumen li:last-child {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #1E3A8A;
+}
+
+#total {
+    font-size: 20px;
+    font-weight: bold;
+    color: #1E3A8A;
+
+    border-top: 1px solid #D1D5DB;
+    padding-top: 12px;
+}
+
+/* ==============================
+   RESPONSIVE BÁSICO
+============================== */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    .contenedor-registro {
+        padding: 18px;
+    }
+
+    .contenedor-principal h1 {
+        font-size: 25px;
+    }
+
+    .contenedor-registro__tabla {
+        font-size: 12px;
+    }
+
+    .contenedor-registro__tabla th,
+    .contenedor-registro__tabla td {
+        padding: 10px 5px;
+        font-size: 12px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
