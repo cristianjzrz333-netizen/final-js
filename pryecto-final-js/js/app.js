@@ -10,7 +10,6 @@ const subtotal = document.getElementById("subtotal");
 const aviso = document.getElementById("aviso");
 const tabla = document.getElementById("tablaPedido");
 const resumen = document.getElementById("resumen");
-const total = document.getElementById("total")
 
 /* Alias para funcionalidades */
 const btnAgregar = document.getElementById("agregar");
